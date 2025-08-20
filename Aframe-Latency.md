@@ -10,7 +10,4 @@ Once the event has been uploaded, analysis begins. If the data quality of the ev
 
 ![My plot](plots/grb_skymap_latency_hist.png) 
 
-GRBs that coincide temporally and spatially with a gravitational wave trigger are granted the label EM COINC. These events are a small fraction of all GRB triggers. Their latencies are shown below for all 67 currently uploaded EM COINC Fermi GRBs in blue, and those that have latencies under 60 seconds in orange.  
-
-![My plot](plots/em_coinc_fermi_grb_latency_hist.png)
 
